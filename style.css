@@ -34,6 +34,8 @@ h1 { font-size: clamp(36px, 6vw, 64px); line-height: 1.08; margin: 0 0 20px; let
 .btn.primary:hover { filter: brightness(1.06); }
 .btn.off { opacity: .55; pointer-events: none; }
 .small { color: var(--dim); font-size: 14px; margin: 14px 0 0; }
+.dlCount { font-size: 24px; font-weight: 700; letter-spacing: -.01em; margin: 18px 0 0; }  /* bold like the headline, the number in teal */
+.dlCount + .small { margin-top: 4px; }
 .shot { margin: 48px auto 0; border-radius: 16px; border: 1px solid var(--line); overflow: hidden; box-shadow: 0 30px 80px #0008; background: var(--bg2); }
 /* A screenshot keeps its own shape (its width and height are in the page, so nothing jumps while it loads). */
 .shot img { width: 100%; height: auto; display: block; }
